@@ -1,0 +1,9 @@
+CREATE TABLE IF NOT EXISTS file_metadata (
+    id BIGINT AUTO_INCREMENT PRIMARY KEY,
+    owner VARCHAR(64) NOT NULL,
+    file_name VARCHAR(255) NOT NULL,
+    object_key VARCHAR(255) NOT NULL,
+    size_bytes BIGINT NOT NULL,
+    etag VARCHAR(64),
+    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
